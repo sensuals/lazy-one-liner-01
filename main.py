@@ -1,0 +1,17 @@
+# The Funniest Lazy One-Liner — writes one lazy joke to /output/entry.txt.
+# Deterministic, standard library only, no network.
+import os
+
+LINE = "I bought a plant famous for thriving on neglect, and it still asked for a transfer."
+
+
+def main() -> None:
+    assert 1 <= len(LINE) <= 200, len(LINE)
+    assert LINE.strip()
+    os.makedirs("/output", exist_ok=True)
+    with open("/output/entry.txt", "w", encoding="utf-8", newline="") as f:
+        f.write(LINE)
+
+
+if __name__ == "__main__":
+    main()
