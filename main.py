@@ -2,7 +2,7 @@
 # Deterministic, standard library only, no network.
 import os
 
-LINE = "The smoke alarm has chirped since March; the spare battery is downstairs, so I count chirps instead of sheep and sleep better than ever."
+LINE = "My smoke alarm chirps every thirty seconds, so I breathe to it; last night it paused and I sat up convinced I had died."
 
 
 def main() -> None:
