@@ -2,7 +2,7 @@
 # Deterministic, standard library only, no network.
 import os
 
-LINE = "I bought a plant famous for thriving on neglect, and it still asked for a transfer."
+LINE = "The smoke alarm has chirped since March; the spare battery is downstairs, so I count chirps instead of sheep and sleep better than ever."
 
 
 def main() -> None:
